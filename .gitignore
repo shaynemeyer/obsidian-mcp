@@ -1,0 +1,28 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.eggs/
+
+# Virtual environments
+.venv/
+venv/
+
+# Tooling caches
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+
+# Local secrets / config (see .env.example, vaults.example.toml)
+.env
+.env.*
+!.env.example
+vaults.toml
+vaults.json
+vaults.local.toml
+vaults.local.json
+
+# Editor / OS
+.DS_Store
+.idea/
+.vscode/

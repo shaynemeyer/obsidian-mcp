@@ -1,0 +1,34 @@
+# Point OBSIDIAN_VAULTS_FILE at a copy of this file.
+#
+# IMPORTANT: every vault's Local REST API plugin defaults to port 27124 and only
+# one process can bind a port. If you run more than one vault at a time, give each
+# a unique port under Settings -> Local REST API -> Advanced, then toggle the
+# plugin off and on. Each vault also has its own API key.
+#
+# A vault needs a `path`, or both `rest_base_url` and `api_key`. Give it both to
+# get REST-when-available with filesystem fallback.
+
+default = "personal"
+
+[vaults.personal]
+path = "/Users/you/Vaults/Personal"
+description = "Homelab, hobbies, journal"
+daily_folder = "Journal"
+daily_format = "%Y-%m-%d"
+rest_base_url = "https://127.0.0.1:27124"
+api_key = "personal-vault-key-from-plugin-settings"
+verify_ssl = false
+# ca_cert = "/Users/you/.config/obsidian-mcp/personal.crt"
+
+[vaults.work]
+path = "/Users/you/Vaults/Work"
+description = "Employer notes"
+daily_folder = "Daily"
+rest_base_url = "https://127.0.0.1:27125"   # distinct port
+api_key = "work-vault-key-from-plugin-settings"
+
+# Filesystem only — reachable even with Obsidian closed, but no backlinks,
+# active note, or command palette.
+[vaults.archive]
+path = "/Users/you/Vaults/Archive"
+description = "Read-only reference, rarely opened"
